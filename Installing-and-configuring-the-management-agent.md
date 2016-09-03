@@ -50,7 +50,14 @@ organizations_work_costCenter
 ```
 You can add as many other types to the list as you like. One limitation of the MA is that you can only have one of each type. E.g you cannot have more than one 'work' type or organization.
 
-The example below shows 'phones' and 'organizations' having only a 'work' type. 'IM Address' types are not provided, so no IM address attributes are exposed by the MA.
+If you declare phone numbers with a 'work', 'home' and 'mobile' type, the following attributes would be available in the MA
+```
+phones_work
+phones_home
+phones_mobile
+```
+
+If no types are specified for a field, then no attributes will be available in the MA for that type. For example, in the image below, there are no types set for 'IM Address', therefore, no IM Address attributes will be present in the MA.
 
 ![](images/A3-InstallMA.PNG)
 
