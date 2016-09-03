@@ -18,10 +18,12 @@ Once the management agent has been installed, you may need to restart the FIM Sy
 | Key file password | The password to the P12 file |
 | Log file path | A path where the management agent operation and password change logs will be written |
 
+![](images/A2-InstallMA.PNG)
+
 ### Schema
 The Google Apps API data structures present some challenges when it comes to integrating with FIM. Certain data types form complex arrays that are difficult to present in a flat directory structure. The management handles this by requiring you to declare up front what types of those complex fields you want to manage.
 
-For example, Google Apps allows you to have multiple 'organizations' per user. Each organization has a set of values that you can set (see the [api documentation](https://developers.google.com/admin-sdk/directory/v1/reference/users#resource) for full details
+For example, Google Apps allows you to have multiple 'organizations' per user. Each organization has a set of values that you can set (see the [api documentation](https://developers.google.com/admin-sdk/directory/v1/reference/users#resource) for full details)
 ``` 
 "organizations": [
     {
@@ -46,8 +48,17 @@ organizations_work_location
 organizations_work_domain
 organizations_work_costCenter
 ```
-You can add as many other types to the list as you like. One limitation of the MA is that you can only have one of each type. E.g you cannot have more than one 'work' type.
+You can add as many other types to the list as you like. One limitation of the MA is that you can only have one of each type. E.g you cannot have more than one 'work' type or organization.
 
-![](images/A2-InstallMA.PNG)
+The example below shows 'phones' and 'organizations' having only a 'work' type. 'IM Address' types are not provided, so no IM address attributes are exposed by the MA.
+
 ![](images/A3-InstallMA.PNG)
+
+### Global Parameters
+The MA allows you to define regular expression filters that apply to email addresses of groups, users, and contacts being imported. Only objects with addresses that match the filter will be imported.
+
+To include all objects, leave these fields blank.
+
+Optionally you can choose to exclude groups that are user-created from being seen by the MA.
+
 ![](images/A4-InstallMA.PNG)
