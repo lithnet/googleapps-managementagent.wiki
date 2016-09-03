@@ -1,6 +1,6 @@
 ## Installing the management agent
 
-After [[Creating an authorizing a Google Apps service account]], you can install the management agent. Download the latest version from the [releases](https://github.com/lithnet/googleapps-managementagent/releases/) and run the installer on the server that has the FIM synchronization service installed.
+After [[creating and authorizing a Google Apps service account]], you can install the management agent. Download the latest version from the [releases](https://github.com/lithnet/googleapps-managementagent/releases/) and run the installer on the server that has the FIM synchronization service installed.
 
 ### Create Management Agent
 Once the management agent has been installed, you may need to restart the FIM Synchronization Service Client application if you do not see the `Google Apps (Lithnet)` management agent type listed.
@@ -12,9 +12,9 @@ Once the management agent has been installed, you may need to restart the FIM Sy
 | --- | --- |
 | Customer ID | If you want to manage a specific customer ID, you can provide that here, otherwise use `my_customer`, which defaults to the customer ID of the provided service account |
 | Primary domain | Enter the primary domain name for the Google Apps instance |
-| Service account email address | The service account address obtained during the [[Creating an authorizing a Google Apps service account]] process |
+| Service account email address | The service account address obtained during the [[creating and authorizing a Google Apps service account]] process |
 | User email address | The actual email address of the user account in the domain with administrative rights |
-| Key file | The P12 file obtained during the [[Creating an authorizing a Google Apps service account]] process |
+| Key file | The P12 file obtained during the [[creating and authorizing a Google Apps service account]] process |
 | Key file password | The password to the P12 file |
 | Log file path | A path where the management agent operation and password change logs will be written |
 
