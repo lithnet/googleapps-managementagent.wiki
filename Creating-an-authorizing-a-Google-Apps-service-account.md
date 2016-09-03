@@ -1,54 +1,56 @@
-1. Create a new user in your Google Apps instance, and make this user an administrator. This will be the account the FIM service uses to administrator the Google Apps instance.
-2. Using that account, login to the [Google Developers Console](https://console.developers.google.com)
-3. Create a new API project
+Step 1. Create a new user in your Google Apps instance, and make this user an administrator. This will be the account the FIM service uses to administrator the Google Apps instance.
+
+Step 2. Using that account, login to the [Google Developers Console](https://console.developers.google.com)
+
+Step 3. Create a new API project
 
 ![](images/1-Credentials.PNG)
 
-4. Give the API project an appropriate name
+Step 4. Give the API project an appropriate name
 
 ![](images/2-CreateProfile.png)
 
-5. When the project has been created, create a new set of credentials of the service account key type
+Step 5. When the project has been created, create a new set of credentials of the service account key type
 
 ![](images/3-CreateCredentials.PNG)
 
-6. Select the option to create a new service account, providing a service account name and ID, and assigning the 'sevice account actor' role. Ensure that 'p12' is selected as the key type
+Step 6. Select the option to create a new service account, providing a service account name and ID, and assigning the 'sevice account actor' role. Ensure that 'p12' is selected as the key type
 
 ![](images/4-SelectKeyType.PNG)
 
-7. Save the resulting p12 file, noting the secret provided. This will be used by the management agent to authenticate to the Google APIs later
+Step 7. Save the resulting p12 file, noting the secret provided. This will be used by the management agent to authenticate to the Google APIs later
 
 ![](images/5-PrivateKey.PNG)
 
-8. Once the service account has been created, select the option to manage service accounts
+Step 8. Once the service account has been created, select the option to manage service accounts
 
 ![](images/6-ManageServiceAccounts.PNG)
 
-9. Select the option to edit the service account
+Step 9. Select the option to edit the service account
 
 ![](images/7-EditServiceAccount.png)
 
-10. Enable domain-wide delegation on the account, and provide a product name (this is not seen by end users)
+Step 10. Enable domain-wide delegation on the account, and provide a product name (this is not seen by end users)
 
 ![](images/8-EnableDelegation.PNG)
 
-11. Now select the option to 'view client ID'
+Step 11. Now select the option to 'view client ID'
 
 ![](images/9-ViewClientID.png)
 
-12. Record the client ID provided, as well as the service account email address. These will be needed later in the configuration process.
+Step 12. Record the client ID provided, as well as the service account email address. These will be needed later in the configuration process.
 
 ![](images/10-GetClientID.png)
 
-13. Log into the google admin console. Select the security option
+Step 13. Log into the google admin console. Select the security option
 
 ![](images/11-AdminConsole.PNG)
 
-14. Expand to the advance settings section, and select Manage API client access
+Step 14. Expand to the advance settings section, and select Manage API client access
 
 ![](images/12-ManageAPIClientAccess.PNG)
 
-15. Add a new client by providing the client ID obtained in step 12, and the following string for the API scopes
+Step 15. Add a new client by providing the client ID obtained in step 12, and the following string for the API scopes
 
 ```
 https://www.googleapis.com/auth/admin.directory.domain,https://apps-apis.google.com/a/feeds/emailsettings/2.0/,http://www.google.com/m8/feeds/contacts/,https://www.googleapis.com/auth/admin.directory.user,https://www.googleapis.com/auth/admin.directory.domain,https://www.googleapis.com/auth/admin.directory.group,https://www.googleapis.com/auth/admin.directory.group.member,https://www.googleapis.com/auth/admin.directory.userschema,https://www.googleapis.com/auth/apps.groups.settings
