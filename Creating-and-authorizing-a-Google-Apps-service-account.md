@@ -42,7 +42,7 @@ Step 12. Record the client ID provided, as well as the service account email add
 
 ![](images/10-GetClientID.png)
 
-Step 13. Click on 'library' on the API manager page, and search for the `Admin SDK` and `Group Settings` APIs and enable them for use in your project
+Step 13. Click on 'library' on the API manager page, and search for the `Admin SDK`, `Group Settings`, and `Google Calendar` APIs and enable them for use in your project
 
 ![](images/9B-EnableAPIs.PNG)
 
@@ -57,7 +57,7 @@ Step 15. Expand to the advance settings section, and select Manage API client ac
 Step 16. Add a new client by providing the client ID obtained in step 12, and the following string for the API scopes
 
 ```
-https://www.googleapis.com/auth/admin.directory.domain,https://apps-apis.google.com/a/feeds/emailsettings/2.0/,http://www.google.com/m8/feeds/contacts/,https://www.googleapis.com/auth/admin.directory.user,https://www.googleapis.com/auth/admin.directory.domain,https://www.googleapis.com/auth/admin.directory.group,https://www.googleapis.com/auth/admin.directory.group.member,https://www.googleapis.com/auth/admin.directory.userschema,https://www.googleapis.com/auth/apps.groups.settings
+https://www.googleapis.com/auth/admin.directory.domain,https://apps-apis.google.com/a/feeds/emailsettings/2.0/,http://www.google.com/m8/feeds/contacts/,https://www.googleapis.com/auth/admin.directory.user,https://www.googleapis.com/auth/admin.directory.domain,https://www.googleapis.com/auth/admin.directory.group,https://www.googleapis.com/auth/admin.directory.group.member,https://www.googleapis.com/auth/admin.directory.userschema,https://www.googleapis.com/auth/apps.groups.settings,https://www.googleapis.com/auth/admin.directory.resource.calendar,https://www.googleapis.com/auth/calendar
 ```
 
 ![](images/13-AddScopes.PNG)
