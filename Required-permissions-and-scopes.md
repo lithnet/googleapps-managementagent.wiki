@@ -1,0 +1,50 @@
+In order to operate correctly, the management agent requires an account with permission to manage the objects, which has an associated service account that has access to the appropriate API scopes. 
+
+Note that granting the scopes to the service account is not enough. The user object must either have admin rights, or have delegated permissions to the required object.
+
+Versions of the MA prior to build 1.1.6663 require all scopes to be granted to the service account
+```
+https://www.googleapis.com/auth/admin.directory.domain.readonly
+https://apps-apis.google.com/a/feeds/emailsettings/2.0/
+http://www.google.com/m8/feeds/contacts/
+https://www.googleapis.com/auth/admin.directory.user
+https://www.googleapis.com/auth/admin.directory.group
+https://www.googleapis.com/auth/admin.directory.group.member
+https://www.googleapis.com/auth/admin.directory.userschema
+https://www.googleapis.com/auth/apps.groups.settings
+https://www.googleapis.com/auth/admin.directory.resource.calendar
+https://www.googleapis.com/auth/calendar
+```
+
+Versions after 1.1.6663 only require permissions for the object types you want to manage. The minimum scopes required for each object type are shown below. 
+
+## user
+`https://www.googleapis.com/auth/admin.directory.user`
+`https://www.googleapis.com/auth/admin.directory.userschema`
+
+## advancedUser
+`https://www.googleapis.com/auth/admin.directory.user`
+`https://www.googleapis.com/auth/admin.directory.userschema`
+`https://apps-apis.google.com/a/feeds/emailsettings/2.0/`
+
+## group
+`https://www.googleapis.com/auth/admin.directory.group`
+`https://www.googleapis.com/auth/admin.directory.group.member`
+`https://www.googleapis.com/auth/apps.groups.settings`
+`https://www.googleapis.com/auth/admin.directory.domain.readonly`
+
+## contact
+`http://www.google.com/m8/feeds/contacts/`
+
+## calendar
+`https://www.googleapis.com/auth/calendar`
+`https://www.googleapis.com/auth/admin.directory.resource.calendar`
+
+## building
+`https://www.googleapis.com/auth/admin.directory.resource.calendar`
+
+## feature 
+`https://www.googleapis.com/auth/admin.directory.resource.calendar`
+
+## domain
+`https://www.googleapis.com/auth/admin.directory.domain.readonly`
