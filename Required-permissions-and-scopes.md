@@ -10,7 +10,7 @@ http://www.google.com/m8/feeds/contacts/
 https://www.googleapis.com/auth/admin.directory.user
 https://www.googleapis.com/auth/admin.directory.group
 https://www.googleapis.com/auth/admin.directory.group.member
-https://www.googleapis.com/auth/admin.directory.userschema
+https://www.googleapis.com/auth/admin.directory.userschema.readonly
 https://www.googleapis.com/auth/apps.groups.settings
 https://www.googleapis.com/auth/admin.directory.resource.calendar
 https://www.googleapis.com/auth/calendar
@@ -20,11 +20,11 @@ Versions after 1.1.6663 only require permissions for the object types you want t
 
 ## user
 `https://www.googleapis.com/auth/admin.directory.user`
-`https://www.googleapis.com/auth/admin.directory.userschema`
+`https://www.googleapis.com/auth/admin.directory.userschema.readonly`
 
 ## advancedUser
 `https://www.googleapis.com/auth/admin.directory.user`
-`https://www.googleapis.com/auth/admin.directory.userschema`
+`https://www.googleapis.com/auth/admin.directory.userschema.readonly`
 `https://apps-apis.google.com/a/feeds/emailsettings/2.0/`
 
 ## group
