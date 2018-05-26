@@ -10,11 +10,11 @@ Step 4. Give the API project an appropriate name
 
 ![](images/2-CreateProfile.png)
 
-Step 5. When the project has been created, create a new set of credentials of the service account key type
+Step 5. When the project has been created, go to the `APIs & Services` page, and select `Credentials`. Create a new set of credentials of the service account key type
 
 ![](images/3-CreateCredentials.PNG)
 
-Step 6. Select the option to create a new service account, providing a service account name and ID, and assigning the 'sevice account actor' role. Ensure that 'p12' is selected as the key type
+Step 6. Select the option to create a new service account, providing a service account name and ID, and assigning the 'service account user' role. Ensure that 'p12' is selected as the key type
 
 ![](images/4-SelectKeyType.PNG)
 
