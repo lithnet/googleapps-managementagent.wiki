@@ -62,3 +62,4 @@ https://www.googleapis.com/auth/admin.directory.domain.readonly,https://apps-api
 
 ![](images/13-AddScopes.PNG)
 
+**Note**: It can take up to 24 hours for domain-wide delegation to take effect. Although in most cases, it takes 5-10 minutes. During this time you may receive an error when trying to create the MA, with an event log message that contains the text `Client is unauthorized to retrieve access tokens using this method`
