@@ -30,35 +30,35 @@ Step 9. Click on the same of the service account to edit it
 
 ![](images/6b-EditServiceAccount.png)
 
-Step 9. Select the option to edit the service account
+Step 10. Select the option to edit the service account
 
 ![](images/7-EditServiceAccount.png)
 
-Step 10. Enable domain-wide delegation on the account, and provide a product name (this is not seen by end users)
+Step 11. Enable domain-wide delegation on the account, and provide a product name (this is not seen by end users)
 
 ![](images/8-EnableDelegation.PNG)
 
-Step 11. Return to the service accounts list, and from the list of service accounts, select the option to 'view client ID'
+Step 12. Return to the service accounts list, and from the list of service accounts, select the option to 'view client ID'
 
 ![](images/9-ViewClientID.png)
 
-Step 12. Record the client ID provided, as well as the service account email address. These will be needed later in the configuration process.
+Step 13. Record the client ID provided, as well as the service account email address. These will be needed later in the configuration process.
 
 ![](images/10-GetClientID.png)
 
-Step 13. Click on 'library' on the API manager page, and search for the `Admin SDK`, `Group Settings`, and `Google Calendar` APIs and enable them for use in your project
+Step 14. Click on 'library' on the API manager page, and search for the `Admin SDK`, `Group Settings`, and `Google Calendar` APIs and enable them for use in your project
 
 ![](images/9B-EnableAPIs.PNG)
 
-Step 14. Log into the google admin console. Select the security option
+Step 15. Log into the google admin console. Select the security option
 
 ![](images/11-AdminConsole.PNG)
 
-Step 15. Expand to the advance settings section, and select Manage API client access
+Step 16. Expand to the advance settings section, and select Manage API client access
 
 ![](images/12-ManageAPIClientAccess.PNG)
 
-Step 16. Add a new client by providing the client ID obtained in step 12, and the following string for the API scopes
+Step 17. Add a new client by providing the client ID obtained in step 12, and the following string for the API scopes
 
 ```
 https://www.googleapis.com/auth/admin.directory.domain.readonly,https://apps-apis.google.com/a/feeds/emailsettings/2.0/,http://www.google.com/m8/feeds/contacts/,https://www.googleapis.com/auth/admin.directory.user,https://www.googleapis.com/auth/admin.directory.group,https://www.googleapis.com/auth/admin.directory.group.member,https://www.googleapis.com/auth/admin.directory.userschema.readonly,https://www.googleapis.com/auth/apps.groups.settings,https://www.googleapis.com/auth/admin.directory.resource.calendar,https://www.googleapis.com/auth/calendar
