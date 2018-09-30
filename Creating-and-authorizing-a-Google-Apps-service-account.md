@@ -26,6 +26,10 @@ Step 8. Once the service account has been created, select the option to manage s
 
 ![](images/6-ManageServiceAccounts.PNG)
 
+Step 9. Click on the same of the service account to edit it
+
+![](images/6b-EditServiceAccount.png)
+
 Step 9. Select the option to edit the service account
 
 ![](images/7-EditServiceAccount.png)
@@ -34,7 +38,7 @@ Step 10. Enable domain-wide delegation on the account, and provide a product nam
 
 ![](images/8-EnableDelegation.PNG)
 
-Step 11. Now select the option to 'view client ID'
+Step 11. Return to the service accounts list, and from the list of service accounts, select the option to 'view client ID'
 
 ![](images/9-ViewClientID.png)
 
