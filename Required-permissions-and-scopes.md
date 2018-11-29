@@ -14,37 +14,61 @@ https://www.googleapis.com/auth/admin.directory.userschema.readonly
 https://www.googleapis.com/auth/apps.groups.settings
 https://www.googleapis.com/auth/admin.directory.resource.calendar
 https://www.googleapis.com/auth/calendar
+https://www.googleapis.com/auth/gmail.settings.basic
+https://www.googleapis.com/auth/gmail.settings.sharing
 ```
 
 Versions after 1.1.6663 only require permissions for the object types you want to manage. The minimum scopes required for each object type are shown below. 
 
 ## user
-`https://www.googleapis.com/auth/admin.directory.user`
-`https://www.googleapis.com/auth/admin.directory.userschema.readonly`
+```
+https://www.googleapis.com/auth/admin.directory.user
+https://www.googleapis.com/auth/admin.directory.userschema.readonly
+```
+
+If delegates or sendAs addresses are required, then the following scopes are also required
+```
+https://www.googleapis.com/auth/gmail.settings.basic
+https://www.googleapis.com/auth/gmail.settings.sharing
+```
 
 ## advancedUser
-`https://www.googleapis.com/auth/admin.directory.user`
-`https://www.googleapis.com/auth/admin.directory.userschema.readonly`
-`https://apps-apis.google.com/a/feeds/emailsettings/2.0/`
+```
+https://www.googleapis.com/auth/admin.directory.user
+https://www.googleapis.com/auth/admin.directory.userschema.readonly
+https://apps-apis.google.com/a/feeds/emailsettings/2.0/
+```
 
 ## group
-`https://www.googleapis.com/auth/admin.directory.group`
-`https://www.googleapis.com/auth/admin.directory.group.member`
-`https://www.googleapis.com/auth/apps.groups.settings`
-`https://www.googleapis.com/auth/admin.directory.domain.readonly`
+```
+https://www.googleapis.com/auth/admin.directory.group
+https://www.googleapis.com/auth/admin.directory.group.member
+https://www.googleapis.com/auth/apps.groups.settings
+https://www.googleapis.com/auth/admin.directory.domain.readonly
+```
 
 ## contact
-`http://www.google.com/m8/feeds/contacts/`
+```
+http://www.google.com/m8/feeds/contacts/
+```
 
 ## calendar
-`https://www.googleapis.com/auth/calendar`
-`https://www.googleapis.com/auth/admin.directory.resource.calendar`
+```
+https://www.googleapis.com/auth/calendar
+https://www.googleapis.com/auth/admin.directory.resource.calendar
+```
 
 ## building
-`https://www.googleapis.com/auth/admin.directory.resource.calendar`
+```
+https://www.googleapis.com/auth/admin.directory.resource.calendar
+```
 
 ## feature 
-`https://www.googleapis.com/auth/admin.directory.resource.calendar`
+```
+https://www.googleapis.com/auth/admin.directory.resource.calendar
+```
 
 ## domain
-`https://www.googleapis.com/auth/admin.directory.domain.readonly`
+```
+https://www.googleapis.com/auth/admin.directory.domain.readonly
+```
