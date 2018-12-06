@@ -26,17 +26,10 @@ https://www.googleapis.com/auth/admin.directory.user
 https://www.googleapis.com/auth/admin.directory.userschema.readonly
 ```
 
-If delegates or sendAs addresses are required, then the following scopes are also required
+If delegates or send-as addresses are required, then the following scopes are also required
 ```
 https://www.googleapis.com/auth/gmail.settings.basic
 https://www.googleapis.com/auth/gmail.settings.sharing
-```
-
-## advancedUser
-```
-https://www.googleapis.com/auth/admin.directory.user
-https://www.googleapis.com/auth/admin.directory.userschema.readonly
-https://apps-apis.google.com/a/feeds/emailsettings/2.0/
 ```
 
 ## group
