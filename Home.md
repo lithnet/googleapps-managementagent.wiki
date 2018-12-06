@@ -4,7 +4,7 @@ The Lithnet Google Apps Management Agent provides support for managing Google Ap
 
 ## Features
 * Supports the import and export of domain shared contact objects
-* Supports the import and export of user objects
+* Supports the import and export of user objects, including attributes from your custom schema
 * Supports the import and export of group objects including group settings
 * Supports the import and export of resources (calendars, buildings, features)
 * Supports the import of domains and aliases (read only)
