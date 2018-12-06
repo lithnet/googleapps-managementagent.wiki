@@ -6,6 +6,7 @@ The Lithnet Google Apps Management Agent provides support for managing Google Ap
 * Supports the import and export of domain shared contact objects
 * Supports the import and export of user objects
 * Supports the import and export of group objects including group settings
+* Supports the import and export of resources (calendars, buildings, features)
 * Supports the import of domains and aliases (read only)
 * High performance import and export through the use of multithreading and batch updates
 * Confirming (delta) import support for all object types
@@ -18,4 +19,3 @@ The Lithnet Google App MA requires FIM 2010 R2 at least version 4.1.3441, and .N
 ## Getting started
 * [[Creating and authorizing a Google Apps service account]]
 * [[Installing and configuring the management agent]]
-
