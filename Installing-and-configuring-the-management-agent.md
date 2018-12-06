@@ -21,6 +21,7 @@ Once the management agent has been installed, you may need to restart the FIM Sy
 ![](images/A2-InstallMA.PNG)
 
 ### Schema
+#### Fixed data types
 The Google Apps API data structures present some challenges when it comes to integrating with FIM. Certain data types form complex arrays that are difficult to present in a flat directory structure. The management handles this by requiring you to declare up front what types of those complex fields you want to manage.
 
 For example, Google Apps allows you to have multiple 'organizations' per user. Each organization has a set of values that you can set (see the [api documentation](https://developers.google.com/admin-sdk/directory/v1/reference/users#resource) for full details)
@@ -61,11 +62,32 @@ If no types are specified for a field, then no attributes will be available in t
 
 ![](images/A3-InstallMA.PNG)
 
+#### Reference attribute types
+You can choose to have the MA render certain attributes as either reference attributes, or string values. You should normally use reference attributes to enforce strong referential integrity between objects, but in certain cases, you may prefer to deal with these attributes as strings. If you choose to render these attributes as strings, FIM can no longer maintain referential integrity and you will have to deal with this manually.
+
+#### Custom schema
+The MA supports creating custom classes of user objects. These are presented to FIM as discreet object types, while in the Google directory, they are all standard user objects. In order to take advantage of custom classes, you must [deploy a new custom schema](https://support.google.com/a/answer/6208725?hl=en) in google called `LithnetGoogleAppsMA` and it must have a single-valued `STRING` attribute named `objectType`. Once this has been created, a text box will appear on this screen giving you the option to list the object types you want to manage.
+
+#### Advanced user attributes
+
 ### Global Parameters
+#### Object filters
 The MA allows you to define regular expression filters that apply to email addresses of groups, users, and contacts being imported. Only objects with addresses that match the filter will be imported.
 
 To include all objects, leave these fields blank.
 
 Optionally you can choose to exclude groups that are user-created from being seen by the MA.
+
+#### User filtering
+You can specify a filter to restrict your user search to certain OUs within Google Apps. Refer to Google's [API documentation](https://developers.google.com/admin-sdk/directory/v1/guides/search-users) for more information
+
+#### Inherit group roles
+Google groups allows different levels of membership being a `MEMBER`, `MANAGER`, or `OWNER`. When this setting is disabled, a user will appear in only of the `member`, `manager`, or `owner` attributes. When enabled, users with the `MANAGER` role will appear in both the `member` and `manager` attribute list, and users with the `OWNER` role will appear in the `member`, `manager`, and `owner` lists.
+
+#### Calendar permission change notifications
+If you enable this setting, users will receive an email notification from Google when they are added to a calendar. If it is not selected, users are granted access to calendar resources without notification from Google.
+
+#### Contact DN prefix
+Contact objects require a prefix on their email address to ensure that they don't conflict with a real user or group in the directory. You can customize this prefix, but in most cases, its ok to leave it as the default of `custom`
 
 ![](images/A4-InstallMA.PNG)
