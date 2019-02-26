@@ -94,3 +94,6 @@ If you enable this setting, users will receive an email notification from Google
 Contact objects require a prefix on their email address to ensure that they don't conflict with a real user or group in the directory. You can customize this prefix, but in most cases, its ok to leave it as the default of `custom`
 
 ![](images/A4-InstallMA.PNG)
+
+#### Skip Member import on ARCHIVED Courses
+Skipping import of students and teachers on ARCHIVED Courses can speed up import if you have many Archived course objects.
