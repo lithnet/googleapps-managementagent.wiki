@@ -26,7 +26,7 @@ https://www.googleapis.com/auth/admin.directory.user
 https://www.googleapis.com/auth/admin.directory.userschema.readonly
 ```
 
-If delegates or send-as addresses are required, then the following scopes are also required
+If delegates or send-as addresses are required, then the following scopes are also required (Requires v2 management agent or later)
 ```
 https://www.googleapis.com/auth/gmail.settings.basic
 https://www.googleapis.com/auth/gmail.settings.sharing
@@ -64,4 +64,10 @@ https://www.googleapis.com/auth/admin.directory.resource.calendar
 ## domain
 ```
 https://www.googleapis.com/auth/admin.directory.domain.readonly
+```
+
+## classroom (Requires v2 management agent or later)
+```
+https://www.googleapis.com/auth/classroom.courses
+https://www.googleapis.com/auth/classroom.rosters
 ```
