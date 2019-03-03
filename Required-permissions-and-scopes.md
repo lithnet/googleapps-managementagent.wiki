@@ -5,7 +5,6 @@ Note that granting the scopes to the service account is not enough. The user obj
 Versions of the MA prior to build 1.1.6663 require all scopes to be granted to the service account
 ```
 https://www.googleapis.com/auth/admin.directory.domain.readonly
-https://apps-apis.google.com/a/feeds/emailsettings/2.0/
 http://www.google.com/m8/feeds/contacts/
 https://www.googleapis.com/auth/admin.directory.user
 https://www.googleapis.com/auth/admin.directory.group
