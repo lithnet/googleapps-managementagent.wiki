@@ -42,7 +42,7 @@ Step 12. Record the client ID provided, as well as the service account email add
 
 ![](images/10-GetClientID.png)
 
-Step 13. Click on 'library' on the API manager page, and search for the `Admin SDK`, `Gmail`, `Group Settings`, and `Google Calendar` APIs and enable them for use in your project
+Step 13. Click on 'library' on the API manager page, and search for the `Admin SDK`, `Gmail`, `Group Settings`, `Google Calendar` and Classroom APIs and enable them for use in your project
 
 ![](images/9B-EnableAPIs.PNG)
 
