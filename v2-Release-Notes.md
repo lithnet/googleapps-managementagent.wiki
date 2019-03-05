@@ -1,5 +1,5 @@
 ## New Features
-Version 2 of the management agent includes many new features and capabilities
+Version 2 of the management agent includes many new features and capabilities. These include;
 * Calendars
 * Features
 * Buildings
@@ -7,7 +7,7 @@ Version 2 of the management agent includes many new features and capabilities
 * User custom object types
 * User custom schema
 * Removes the use of the deprecated email settings API
-* Includes support for new gmail settings including delegates and send-as
+* Includes support for modifying the send-as address of users
 
 ## Migrating from v1 to v2
 If you are managing delegates with your current implementation, you will need to modify your scopes to remove the email settings API scope (`https://apps-apis.google.com/a/feeds/emailsettings/2.0/`) and replace it with the new gmail scopes (`https://www.googleapis.com/auth/gmail.settings.basic` `https://www.googleapis.com/auth/gmail.settings.sharing`).
