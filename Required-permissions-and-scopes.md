@@ -2,6 +2,13 @@ In order to operate correctly, the management agent requires an account with per
 
 Note that granting the scopes to the service account is not enough. The user object must either have admin rights, or have delegated permissions to the required object.
 
+_Note that the required scopes have changed between **V1** and **V2** depending on what functionality of the Connector you're using. You could need to review the scopes when upgrading the agent to avoid permission errors._
+
+E.g. the following errors indicate that the scopes for the User Schema needs to be reviewed:
+> "Permission to read the user custom schema was denied"
+
+> "Permission related TokenResponseException while reading the user custom schema"
+
 Versions of the MA prior to build 1.1.6663 require all scopes to be granted to the service account
 ```
 https://www.googleapis.com/auth/admin.directory.domain.readonly
