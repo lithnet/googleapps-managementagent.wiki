@@ -15,9 +15,9 @@ If you are managing delegates with your current implementation, you will need to
 
 Remember that scope changes in the Google admin console can take up to 24 hours to take effect, so if you encounter access denied issues after making the change, wait a while and try again. 
 
-You'll also need to enable the `gmail` API for your service account in the google developer console. See the full guide for [[Creating and authorizing a Google Apps service account]] for detailed instructions.
+You'll also need to enable the `gmail` API for your service account in the google developer console. See the full guide for [[Creating and authorizing a Google Workspace service account]] for detailed instructions.
 
 The v2 MA supports a restricted scope set, where you only need to authorize the scopes for the object types you select. Read the [[required permissions and scopes]] guide for more information.
 
 ### Addition of Classrooms capability
-In order to use classrooms, you'll need to authorize the service account to request the [[appropriate scopes|required permissions and scopes]], as well as enable the Classrooms API for your service account in the google developer console. See the full guide for [[Creating and authorizing a Google Apps service account]] for detailed instructions.
+In order to use classrooms, you'll need to authorize the service account to request the [[appropriate scopes|required permissions and scopes]], as well as enable the Classrooms API for your service account in the google developer console. See the full guide for [[Creating and authorizing a Google Workspace service account]] for detailed instructions.
