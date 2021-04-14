@@ -18,11 +18,11 @@ The Lithnet Google Workspace Management Agent provides support for managing Goog
 
 ## Add-ons
 The following feature add-ons are available for purchase. Contact [support@lithnet.io](mailto:support@lithnet.io) for more information and pricing for the add-ons
-* [Import and export of orgUnit objects](https://github.com/lithnet/googleapps-managementagent/wiki/Managing-organizational-units.md), and managing orgUnits on users as references, rather than strings
+* [Import and export of orgUnit objects](https://github.com/lithnet/googleapps-managementagent/wiki/Managing-organizational-units), and managing orgUnits on users as references, rather than strings
 
 ## System Requirements
 The Lithnet Google Workspace MA requires MIM 2016, and .NET Framework 4.7.2.
 
 ## Getting started
-* [[Creating and authorizing a Google Apps service account]]
+* [[Creating and authorizing a Google Workspace service account]]
 * [[Installing and configuring the management agent]]
