@@ -69,6 +69,9 @@ You can choose to have the MA render certain attributes as either reference attr
 The MA supports creating custom classes of user objects. These are presented to FIM as discreet object types, while in the Google directory, they are all standard user objects. In order to take advantage of custom classes, you must [deploy a new custom schema](https://support.google.com/a/answer/6208725?hl=en) in google called `LithnetGoogleAppsMA` and it must have a single-valued `STRING` attribute named `objectType`. Once this has been created, a text box will appear on this screen giving you the option to list the object types you want to manage.
 
 #### Advanced user attributes
+Enabling advanced user attributes enables managing delegate and send-as settings, however this can significantly slow down the speed of full imports. A separate API call must be made for every user during the import process for each of these selected attributes.
+
+Make new SendAs addresses default - Check this option to make set the Default flag for newly created send-as addresses. It will not affect already added send-as addresses.
 
 ### Global Parameters
 #### Object filters
@@ -91,3 +94,6 @@ If you enable this setting, users will receive an email notification from Google
 Contact objects require a prefix on their email address to ensure that they don't conflict with a real user or group in the directory. You can customize this prefix, but in most cases, its ok to leave it as the default of `custom`
 
 ![](images/A4-InstallMA.PNG)
+
+#### Skip Member import on ARCHIVED Courses
+Skipping import of students and teachers on ARCHIVED Courses can speed up import if you have many Archived course objects.

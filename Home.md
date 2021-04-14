@@ -4,10 +4,14 @@ The Lithnet Google Workspace Management Agent provides support for managing Goog
 
 ## Features
 * Supports the import and export of domain shared contact objects
-* Supports the import and export of user objects
+* Supports the import and export of user objects, including attributes from your custom schema
 * Supports the import and export of group objects including group settings
+* Supports the import and export of resources (calendars, buildings, features)
 * Supports the import of domains and aliases (read only)
+
+* Supports the import and export of course objects (Google Classroom)
 * High performance import and export through the use of multi-threading and batch updates
+
 * Confirming (delta) import support for all object types
 
 > Note: as most Google APIs do not provide delta support, this MA only confirms what was exported in a delta import. Changes made in Google Workspace directly will not be seen until the next full import operation)
@@ -22,4 +26,3 @@ The Lithnet Google Workspace MA requires MIM 2016, and .NET Framework 4.7.2.
 ## Getting started
 * [[Creating and authorizing a Google Apps service account]]
 * [[Installing and configuring the management agent]]
-
