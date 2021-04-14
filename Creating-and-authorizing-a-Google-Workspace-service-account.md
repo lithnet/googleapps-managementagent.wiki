@@ -1,4 +1,4 @@
-Step 1. Create a new user in your Google Apps instance, and make this user an administrator. This will be the account the FIM service uses to administrator the Google Apps instance.
+Step 1. Create a new user in your Google Workspace instance, and make this user an administrator. This will be the account the FIM service uses to administrator the Google Workspace instance.
 
 Step 2. Using that account, login to the [Google Developers Console](https://console.developers.google.com)
 

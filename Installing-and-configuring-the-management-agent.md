@@ -1,6 +1,6 @@
 ## Installing the management agent
 
-After [[creating and authorizing a Google Apps service account]], you can install the management agent. Download the latest version from the [releases](https://github.com/lithnet/googleapps-managementagent/releases/) and run the installer on the server that has the FIM synchronization service installed.
+After [[creating and authorizing a Google Workspace service account]], you can install the management agent. Download the latest version from the [releases](https://github.com/lithnet/googleapps-managementagent/releases/) and run the installer on the server that has the FIM synchronization service installed.
 
 ### Create Management Agent
 Once the management agent has been installed, you may need to restart the FIM Synchronization Service Client application if you do not see the `Google Apps (Lithnet)` management agent type listed.
@@ -11,10 +11,10 @@ Once the management agent has been installed, you may need to restart the FIM Sy
 | Setting | Description |
 | --- | --- |
 | Customer ID | If you want to manage a specific customer ID, you can provide that here, otherwise use `my_customer`, which defaults to the customer ID of the provided service account |
-| Primary domain | Enter the primary domain name for the Google Apps instance |
-| Service account email address | The service account address obtained during the [[creating and authorizing a Google Apps service account]] process |
+| Primary domain | Enter the primary domain name for the Google Workspace instance |
+| Service account email address | The service account address obtained during the [[creating and authorizing a Google Workspace service account]] process |
 | User email address | The actual email address of the user account in the domain with administrative rights |
-| Key file | The P12 file obtained during the [[creating and authorizing a Google Apps service account]] process |
+| Key file | The P12 file obtained during the [[creating and authorizing a Google Workspace service account]] process |
 | Key file password | The password to the P12 file |
 | Log file path | A path where the management agent operation and password change logs will be written |
 
@@ -22,9 +22,9 @@ Once the management agent has been installed, you may need to restart the FIM Sy
 
 ### Schema
 #### Fixed data types
-The Google Apps API data structures present some challenges when it comes to integrating with FIM. Certain data types form complex arrays that are difficult to present in a flat directory structure. The management handles this by requiring you to declare up front what types of those complex fields you want to manage.
+The Google Workspace API data structures present some challenges when it comes to integrating with FIM. Certain data types form complex arrays that are difficult to present in a flat directory structure. The management handles this by requiring you to declare up front what types of those complex fields you want to manage.
 
-For example, Google Apps allows you to have multiple 'organizations' per user. Each organization has a set of values that you can set (see the [api documentation](https://developers.google.com/admin-sdk/directory/v1/reference/users#resource) for full details)
+For example, Google Workspace allows you to have multiple 'organizations' per user. Each organization has a set of values that you can set (see the [api documentation](https://developers.google.com/admin-sdk/directory/v1/reference/users#resource) for full details)
 ``` 
 "organizations": [
     {
@@ -79,7 +79,7 @@ To include all objects, leave these fields blank.
 Optionally you can choose to exclude groups that are user-created from being seen by the MA.
 
 #### User filtering
-You can specify a filter to restrict your user search to certain OUs within Google Apps. Refer to Google's [API documentation](https://developers.google.com/admin-sdk/directory/v1/guides/search-users) for more information
+You can specify a filter to restrict your user search to certain OUs within Google Workspace. Refer to Google's [API documentation](https://developers.google.com/admin-sdk/directory/v1/guides/search-users) for more information
 
 #### Inherit group roles
 Google groups allows different levels of membership being a `MEMBER`, `MANAGER`, or `OWNER`. When this setting is disabled, a user will appear in only of the `member`, `manager`, or `owner` attributes. When enabled, users with the `MANAGER` role will appear in both the `member` and `manager` attribute list, and users with the `OWNER` role will appear in the `member`, `manager`, and `owner` lists.

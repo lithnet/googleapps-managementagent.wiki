@@ -2,25 +2,10 @@ In order to operate correctly, the management agent requires an account with per
 
 Note that granting the scopes to the service account is not enough. The user object must either have admin rights, or have delegated permissions to the required object.
 
-Versions of the MA prior to build 1.1.6663 require all scopes to be granted to the service account
-```
-https://www.googleapis.com/auth/admin.directory.domain.readonly
-https://apps-apis.google.com/a/feeds/emailsettings/2.0/
-http://www.google.com/m8/feeds/contacts/
-https://www.googleapis.com/auth/admin.directory.user
-https://www.googleapis.com/auth/admin.directory.group
-https://www.googleapis.com/auth/admin.directory.group.member
-https://www.googleapis.com/auth/admin.directory.userschema.readonly
-https://www.googleapis.com/auth/apps.groups.settings
-https://www.googleapis.com/auth/admin.directory.resource.calendar
-https://www.googleapis.com/auth/calendar
-https://www.googleapis.com/auth/gmail.settings.basic
-https://www.googleapis.com/auth/gmail.settings.sharing
-```
+## Scopes 
+You only require permissions for the object types you want to manage. The minimum scopes required for each object type are shown below. 
 
-Versions after 1.1.6663 only require permissions for the object types you want to manage. The minimum scopes required for each object type are shown below. 
-
-## user
+### user
 ```
 https://www.googleapis.com/auth/admin.directory.user
 https://www.googleapis.com/auth/admin.directory.userschema.readonly
@@ -32,14 +17,14 @@ https://www.googleapis.com/auth/gmail.settings.basic
 https://www.googleapis.com/auth/gmail.settings.sharing
 ```
 
-## advancedUser
+### advancedUser
 ```
 https://www.googleapis.com/auth/admin.directory.user
 https://www.googleapis.com/auth/admin.directory.userschema.readonly
 https://apps-apis.google.com/a/feeds/emailsettings/2.0/
 ```
 
-## group
+### group
 ```
 https://www.googleapis.com/auth/admin.directory.group
 https://www.googleapis.com/auth/admin.directory.group.member
@@ -47,28 +32,37 @@ https://www.googleapis.com/auth/apps.groups.settings
 https://www.googleapis.com/auth/admin.directory.domain.readonly
 ```
 
-## contact
+### contact
 ```
 http://www.google.com/m8/feeds/contacts/
 ```
 
-## calendar
+### calendar
 ```
 https://www.googleapis.com/auth/calendar
 https://www.googleapis.com/auth/admin.directory.resource.calendar
 ```
 
-## building
+### building
 ```
 https://www.googleapis.com/auth/admin.directory.resource.calendar
 ```
 
-## feature 
+### feature 
 ```
 https://www.googleapis.com/auth/admin.directory.resource.calendar
 ```
 
-## domain
+### domain
 ```
 https://www.googleapis.com/auth/admin.directory.domain.readonly
 ```
+
+### organizationalUnits
+```
+https://www.googleapis.com/auth/admin.directory.orgunit
+```
+
+## Older versions of the management agent
+
+Please note, that versions of the MA prior to build 1.1.6663 require all scopes to be granted to the service account

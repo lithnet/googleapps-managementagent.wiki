@@ -1,19 +1,23 @@
 ![](http://lithnet.github.io/images/logo-ex-small.png)
-# Google Apps Management Agent for FIM 2010 R2 and MIM 2016
-The Lithnet Google Apps Management Agent provides support for managing Google Apps users, groups and shared contacts with FIM 2010 R2 and higher.
+# Google Workspace Management Agent for MIM 2016
+The Lithnet Google Workspace Management Agent provides support for managing Google Workspace users, groups, shared contacts and other objects with MIM 2016.
 
 ## Features
 * Supports the import and export of domain shared contact objects
 * Supports the import and export of user objects
 * Supports the import and export of group objects including group settings
 * Supports the import of domains and aliases (read only)
-* High performance import and export through the use of multithreading and batch updates
+* High performance import and export through the use of multi-threading and batch updates
 * Confirming (delta) import support for all object types
 
-> Note: as most Google APIs do not provide delta support, this MA only confirms what was exported in a delta import. Changes made in Google Apps directly will not be seen until the next full import operation)
+> Note: as most Google APIs do not provide delta support, this MA only confirms what was exported in a delta import. Changes made in Google Workspace directly will not be seen until the next full import operation)
+
+## Add-ons
+The following feature add-ons are available for purchase. Contact [support@lithnet.io](mailto:support@lithnet.io) for more information and pricing for the add-ons
+* [Import and export of orgUnit objects](https://github.com/lithnet/googleapps-managementagent/wiki/Managing-organizational-units.md), and managing orgUnits on users as references, rather than strings
 
 ## System Requirements
-The Lithnet Google App MA requires FIM 2010 R2 at least version 4.1.3441, and .NET Framework 4.6.
+The Lithnet Google Workspace MA requires MIM 2016, and .NET Framework 4.7.2.
 
 ## Getting started
 * [[Creating and authorizing a Google Apps service account]]
