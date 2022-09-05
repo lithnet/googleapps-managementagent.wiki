@@ -1,0 +1,6 @@
+#### [Home](https://docs.lithnet.io/google-workspace-management-agent-for-mim-2016/)
+* [Creating and authorizing a Google Workspace service account](https://docs.lithnet.io/google-workspace-management-agent-for-mim-2016/installation/creating-and-authorizing-a-google-workspace-service-account)
+* [Installing the Management Agent](https://docs.lithnet.io/google-workspace-management-agent-for-mim-2016/installation/installing-and-configuring-the-management-agent)
+* [Managing organizational units](https://docs.lithnet.io/google-workspace-management-agent-for-mim-2016/configuration/managing-organizational-units)
+* [Required permissions and scopes](https://docs.lithnet.io/google-workspace-management-agent-for-mim-2016/configuration/required-permissions-and-scopes)
+* [V2 release notes](https://docs.lithnet.io/google-workspace-management-agent-for-mim-2016/help-and-support/v2-release-notes)
